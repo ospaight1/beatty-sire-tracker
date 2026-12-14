@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beatty sire lots</title>
+<meta name="description" content="Upcoming online sale lots sired by Beatty's Club Lambs sires, gathered from CCI Live, Willoughby Sales, NxtGen Online Sales and SC Online Sales.">
+<style>
+:root {
+  --bg: #f6f4ef; --surface: #ffffff; --surface-2: #efece4; --text: #1f1d1a; --muted: #6b665c;
+  --line: #e2ddd2; --accent: #7a2e1f; --accent-soft: #f3e3dc; --warn: #8a5a00; --warn-soft: #fbefd5;
+  --good: #2f5d3a; --chip: #ffffff; --chip-on: #1f1d1a; --chip-on-text: #ffffff; --shadow: 0 1px 2px rgba(0,0,0,.05);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161513; --surface: #1f1d1a; --surface-2: #2a2723; --text: #f1ede6; --muted: #a59f93;
+    --line: #34312b; --accent: #e59a82; --accent-soft: #3a2620; --warn: #f0c062; --warn-soft: #3a2f17;
+    --good: #8fc79c; --chip: #1f1d1a; --chip-on: #f1ede6; --chip-on-text: #161513; --shadow: none;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161513; --surface: #1f1d1a; --surface-2: #2a2723; --text: #f1ede6; --muted: #a59f93;
+  --line: #34312b; --accent: #e59a82; --accent-soft: #3a2620; --warn: #f0c062; --warn-soft: #3a2f17;
+  --good: #8fc79c; --chip: #1f1d1a; --chip-on: #f1ede6; --chip-on-text: #161513; --shadow: none;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--text);
+  font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: var(--accent); }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+header { padding: 28px 0 12px; }
+h1 { font-size: 26px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; }
+.sub { color: var(--muted); margin: 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 14px 0 4px; font-size: 14px; color: var(--muted); }
+.stats b { color: var(--text); font-size: 18px; margin-right: 4px; }
+.alert { background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 10px 12px; margin: 10px 0; font-size: 14px; }
+
+.controls { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0 10px; border-bottom: 1px solid var(--line); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.search { flex: 1 1 220px; min-width: 0; }
+input[type=search], select {
+  width: 100%; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line);
+  border-radius: 10px; padding: 9px 11px; min-height: 40px;
+}
+select { width: auto; flex: 0 1 auto; max-width: 100%; }
+.chips { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0 2px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip {
+  flex: 0 0 auto; font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--chip); color: var(--text);
+  border-radius: 999px; padding: 6px 11px; cursor: pointer; white-space: nowrap;
+}
+.chip[aria-pressed="true"] { background: var(--chip-on); color: var(--chip-on-text); border-color: var(--chip-on); }
+.chip .n { opacity: .6; margin-left: 4px; }
+.toggles { display: flex; flex-wrap: wrap; gap: 4px 16px; padding-top: 8px; font-size: 13px; color: var(--muted); }
+.toggles label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; min-height: 28px; }
+.toggles input { width: 16px; height: 16px; accent-color: var(--accent); }
+
+main { padding: 6px 0 40px; }
+.day { margin-top: 22px; }
+.day h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
+.day h2 .when { color: var(--accent); }
+.sale { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; box-shadow: var(--shadow); overflow: hidden; }
+.sale-head { padding: 12px 14px 10px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.sale-name { font-weight: 650; font-size: 15.5px; }
+.sale-meta { color: var(--muted); font-size: 13px; }
+.closes { font-size: 13px; color: var(--muted); white-space: nowrap; text-align: right; }
+.closes .soon { color: var(--accent); font-weight: 600; }
+.lot { display: grid; grid-template-columns: 54px 1fr auto; gap: 4px 12px; padding: 10px 14px; border-top: 1px solid var(--line); align-items: start; }
+.lot:first-of-type { border-top: 0; }
+.lotno { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; padding-top: 2px; }
+.lotno b { display: block; color: var(--text); font-size: 17px; line-height: 1.1; }
+.lot-main { min-width: 0; }
+.sire { font-weight: 600; }
+.badge { display: inline-block; font-size: 11.5px; font-weight: 600; border-radius: 6px; padding: 1px 6px; margin-left: 6px; vertical-align: 1px; }
+.b-check { background: var(--warn-soft); color: var(--warn); }
+.b-son { background: var(--surface-2); color: var(--muted); }
+.b-frozen { background: var(--surface-2); color: var(--muted); }
+.b-semen { background: var(--accent-soft); color: var(--accent); }
+.details { color: var(--muted); font-size: 13.5px; overflow-wrap: anywhere; }
+.note { color: var(--warn); font-size: 13px; }
+.view { font-size: 13.5px; white-space: nowrap; padding-top: 2px; text-decoration: none; font-weight: 600; }
+.view:hover { text-decoration: underline; }
+.empty { text-align: center; color: var(--muted); padding: 48px 0; }
+footer { color: var(--muted); font-size: 13px; padding: 10px 0 48px; border-top: 1px solid var(--line); }
+footer p { margin: 8px 0; }
+.sitelist { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.ok { color: var(--good); }
+.bad { color: var(--warn); }
+@media (max-width: 520px) {
+  .controls { position: static; }
+  h1 { font-size: 22px; }
+  .lot { grid-template-columns: 44px 1fr; }
+  .view { grid-column: 2; }
+  .closes { text-align: left; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Beatty sire lots</h1>
+    <p class="sub">Upcoming online sale lots sired by Beatty's Club Lambs sires.</p>
+    <div class="stats" id="stats"></div>
+    <div id="alerts"></div>
+  </header>
+</div>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="row">
+      <div class="search"><input type="search" id="q" placeholder="Search sale, tag, dam or consignor" aria-label="Search lots"></div>
+      <select id="site" aria-label="Sale site"><option value="">All sites</option></select>
+      <select id="sex" aria-label="Sex"><option value="">Any sex</option><option>Wether</option><option>Ewe</option><option>Ram</option></select>
+    </div>
+    <div class="chips" id="sires" role="group" aria-label="Filter by sire"></div>
+    <div class="toggles">
+      <label><input type="checkbox" id="t-check" checked> Lots that need a look</label>
+      <label><input type="checkbox" id="t-son"> Sons of Beatty sires</label>
+      <label><input type="checkbox" id="t-semen"> Semen and embryos</label>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <main id="list" aria-live="polite"></main>
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const store = {
+    get(k) { try { return JSON.parse(localStorage.getItem('bst:' + k)); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem('bst:' + k, JSON.stringify(v)); } catch (e) {} }
+  };
+
+  if (!DATA || !Array.isArray(DATA.lots)) {
+    $('list').appendChild(el('p', 'empty', 'No data yet. The first run hasn’t finished.'));
+    return;
+  }
+
+  const lots = DATA.lots.map((l, i) => Object.assign({ i, t: l.closes ? new Date(l.closes) : null }, l));
+  const now = new Date();
+  const fmtTime = new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+  const fmtDay = new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'short', day: 'numeric' });
+  const fmtStamp = new Intl.DateTimeFormat(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+  const dayKey = (d) => d ? d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate() : 'none';
+
+  function relDay(d) {
+    if (!d) return '';
+    const a = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const b = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+    const diff = Math.round((b - a) / 86400000);
+    if (diff === 0) return 'Today';
+    if (diff === 1) return 'Tomorrow';
+    if (diff === -1) return 'Yesterday';
+    return '';
+  }
+  function untilText(d) {
+    if (!d) return '';
+    const mins = Math.round((d - now) / 60000);
+    if (mins < 0) return 'closing now or closed';
+    if (mins < 60) return 'in ' + mins + ' min';
+    const h = Math.round(mins / 60);
+    if (h < 24) return 'in ' + h + ' hr';
+    return '';
+  }
+
+  // ----- header
+  const updated = DATA.updated ? new Date(DATA.updated) : null;
+  const ageHrs = updated ? (now - updated) / 3600000 : 0;
+  const stats = $('stats');
+  function stat(n, label) { const s = el('span'); s.appendChild(el('b', null, String(n))); s.appendChild(document.createTextNode(label)); stats.appendChild(s); }
+  const base = lots.filter((l) => l.status === 'yes' && l.kind === 'lamb');
+  stat(base.length, 'lambs by Beatty sires');
+  stat(new Set(base.map((l) => l.site + '|' + l.sale)).size, 'sales');
+  if (updated) { const s = el('span', null, 'Updated ' + fmtStamp.format(updated)); stats.appendChild(s); }
+
+  const alerts = $('alerts');
+  (DATA.sites || []).filter((s) => !s.ok).forEach((s) => alerts.appendChild(el('div', 'alert', s.site + ' couldn’t be checked on the last run, so its lots may be missing or out of date.')));
+  if (ageHrs > 30) alerts.appendChild(el('div', 'alert', 'This list hasn’t updated in over a day. Times and lots may be out of date.'));
+  if (DATA.sires_from_site === false) alerts.appendChild(el('div', 'alert', 'Beatty’s sire page couldn’t be read on the last run, so a saved sire list was used.'));
+
+  // ----- controls
+  const siteSel = $('site');
+  [...new Set(lots.map((l) => l.site))].sort().forEach((s) => { const o = el('option', null, s); o.value = s; siteSel.appendChild(o); });
+
+  const allSires = [...(DATA.sires.current || []), ...(DATA.sires.frozen || [])];
+  const frozenSet = new Set(DATA.sires.frozen || []);
+  const state = Object.assign({ q: '', site: '', sex: '', sire: '', check: true, son: false, semen: false }, store.get('f') || {});
+  if (state.sire && !allSires.includes(state.sire)) state.sire = '';
+  $('q').value = state.q; siteSel.value = state.site; $('sex').value = state.sex;
+  $('t-check').checked = state.check; $('t-son').checked = state.son; $('t-semen').checked = state.semen;
+
+  function passesToggles(l) {
+    if (l.kind === 'semen' && !state.semen) return false;
+    if (l.status === 'check' && !state.check) return false;
+    if (l.status === 'son' && !state.son) return false;
+    return true;
+  }
+  function matches(l, ignoreSire) {
+    if (!passesToggles(l)) return false;
+    if (state.site && l.site !== state.site) return false;
+    if (state.sex && (l.sex || '').toLowerCase().indexOf(state.sex.toLowerCase()) !== 0) return false;
+    if (!ignoreSire && state.sire && l.sire !== state.sire) return false;
+    if (state.q) {
+      const hay = [l.sale, l.name, l.lot, l.dam, l.consignor, l.location, l.sire_listed, l.site].join(' ').toLowerCase();
+      if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
+    }
+    return true;
+  }
+
+  function renderChips() {
+    const box = $('sires'); box.textContent = '';
+    const counts = {}; lots.forEach((l) => { if (matches(l, true)) counts[l.sire] = (counts[l.sire] || 0) + 1; });
+    const total = Object.values(counts).reduce((a, b) => a + b, 0);
+    function chip(label, value, n) {
+      const b = el('button', 'chip'); b.type = 'button';
+      b.setAttribute('aria-pressed', String(state.sire === value));
+      b.appendChild(document.createTextNode(label));
+      b.appendChild(el('span', 'n', String(n)));
+      b.addEventListener('click', () => { state.sire = state.sire === value && value ? '' : value; update(); });
+      box.appendChild(b);
+    }
+    chip('All sires', '', total);
+    allSires.filter((s) => counts[s]).sort((a, b) => counts[b] - counts[a]).forEach((s) => chip(s, s, counts[s]));
+  }
+
+  function lotRow(l) {
+    const row = el('div', 'lot');
+    const no = el('div', 'lotno'); no.appendChild(el('span', null, 'Lot')); no.appendChild(el('b', null, l.lot || '–')); row.appendChild(no);
+    const main = el('div', 'lot-main');
+    const line = el('div');
+    line.appendChild(el('span', 'sire', l.status === 'son' ? (l.sire_listed || l.sire) : l.sire));
+    if (l.status === 'check') line.appendChild(el('span', 'badge b-check', 'Needs a look'));
+    if (l.status === 'son') line.appendChild(el('span', 'badge b-son', 'Son of ' + l.sire));
+    if (l.kind === 'semen') line.appendChild(el('span', 'badge b-semen', 'Semen/embryo'));
+    if (frozenSet.has(l.sire) && l.status !== 'son') line.appendChild(el('span', 'badge b-frozen', 'Frozen-semen sire'));
+    main.appendChild(line);
+    const bits = [l.sex, l.name && l.name !== l.lot ? l.name : '', l.dam ? 'Dam: ' + l.dam : ''].filter(Boolean);
+    if (bits.length) main.appendChild(el('div', 'details', bits.join(' · ')));
+    if (l.consignor) main.appendChild(el('div', 'details', l.consignor));
+    if (l.status === 'check' && l.note) main.appendChild(el('div', 'note', l.note));
+    row.appendChild(main);
+    if (/^https:\/\//.test(l.url || '')) {
+      const a = el('a', 'view', 'View lot ↗'); a.href = l.url; a.target = '_blank'; a.rel = 'noopener';
+      row.appendChild(a);
+    }
+    return row;
+  }
+
+  function renderList() {
+    const list = $('list'); list.textContent = '';
+    const shown = lots.filter((l) => matches(l, false));
+    if (!shown.length) { list.appendChild(el('p', 'empty', 'No lots match these filters.')); return; }
+    let curDay = null, dayBox = null, curSale = null, saleBox = null;
+    shown.forEach((l) => {
+      const dk = dayKey(l.t);
+      if (dk !== curDay) {
+        curDay = dk; curSale = null;
+        dayBox = el('section', 'day');
+        const h = el('h2');
+        const rel = relDay(l.t);
+        if (rel) { h.appendChild(el('span', 'when', rel)); h.appendChild(document.createTextNode(' · ')); }
+        h.appendChild(document.createTextNode(l.t ? fmtDay.format(l.t) : 'Closing time not listed'));
+        dayBox.appendChild(h); list.appendChild(dayBox);
+      }
+      const sk = l.site + '|' + l.sale + '|' + (l.closes || '');
+      if (sk !== curSale) {
+        curSale = sk;
+        saleBox = el('div', 'sale');
+        const head = el('div', 'sale-head');
+        const left = el('div');
+        left.appendChild(el('div', 'sale-name', l.sale));
+        left.appendChild(el('div', 'sale-meta', [l.site, l.location].filter(Boolean).join(' · ')));
+        head.appendChild(left);
+        const c = el('div', 'closes');
+        if (l.t) {
+          c.appendChild(document.createTextNode('Closes ' + fmtTime.format(l.t)));
+          const u = untilText(l.t);
+          if (u) { c.appendChild(el('br')); c.appendChild(el('span', 'soon', u)); }
+        }
+        head.appendChild(c);
+        saleBox.appendChild(head);
+        dayBox.appendChild(saleBox);
+      }
+      saleBox.appendChild(lotRow(l));
+    });
+  }
+
+  function update() {
+    state.q = $('q').value.trim(); state.site = siteSel.value; state.sex = $('sex').value;
+    state.check = $('t-check').checked; state.son = $('t-son').checked; state.semen = $('t-semen').checked;
+    store.set('f', state);
+    renderChips(); renderList();
+  }
+  ['q'].forEach((id) => $(id).addEventListener('input', update));
+  ['site', 'sex', 't-check', 't-son', 't-semen'].forEach((id) => $(id).addEventListener('change', update));
+
+  // ----- footer
+  const foot = $('foot');
+  foot.appendChild(el('p', null, 'This list is checked automatically several times a day. Lot details come straight from each sale site, so open the lot page to confirm before you bid. “Needs a look” means the listing names a Beatty sire in an unusual way, such as “Bruh or Wildcat.”'));
+  foot.appendChild(el('p', null, 'Current sires: ' + (DATA.sires.current || []).join(', ') + '.'));
+  if ((DATA.sires.frozen || []).length) foot.appendChild(el('p', null, 'Frozen-semen sires: ' + DATA.sires.frozen.join(', ') + '.'));
+  const sl = el('p', 'sitelist');
+  (DATA.sites || []).forEach((s) => sl.appendChild(el('span', s.ok ? 'ok' : 'bad', (s.ok ? '✓ ' : '⚠ ') + s.site)));
+  foot.appendChild(sl);
+  foot.appendChild(el('p', null, 'Unofficial list. Not affiliated with Beatty’s Club Lambs or the sale sites.'));
+
+  update();
+})();
+</script>
+</body>
+</html>
