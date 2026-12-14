@@ -60,10 +60,21 @@ def main():
                 if closes < now - timedelta(hours=6):
                     continue  # closed more than six hours ago
                 if closes > now + timedelta(days=180):
-                    # Almost always a typo in the sale's year: don't sort it into the future.
-                    r["note"] = (r.get("note") + " " if r.get("note") else "") + \
-                        f"The sale site lists this closing on {closes:%b %d, %Y}."
-                    r["closes"] = None
+                    # Almost always a typo in the sale's year (e.g. 2031 for 2026). If the same
+                    # month and day falls in the next two months, use that date and say so.
+                    fixed = None
+                    for year in (now.year, now.year + 1):
+                        try:
+                            guess = closes.replace(year=year)
+                        except ValueError:
+                            continue
+                        if now - timedelta(hours=6) <= guess <= now + timedelta(days=60):
+                            fixed = guess
+                            break
+                    note = (f"The sale site lists the year as {closes.year}." if fixed else
+                            f"The sale site lists this closing on {closes:%b %d, %Y}.")
+                    r["note"] = (r.get("note") + " " if r.get("note") else "") + note
+                    r["closes"] = fixed.isoformat() if fixed else None
             except ValueError:
                 r["closes"] = None
         r["kind"] = lot_kind(r.get("name"), r.get("sale"))

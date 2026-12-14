@@ -106,7 +106,7 @@ footer p { margin: 8px 0; }
 <div class="wrap">
   <header>
     <h1>Beatty sire lots</h1>
-    <p class="sub">Upcoming online sale lots sired by Beatty's Club Lambs sires.</p>
+    <p class="sub">Online sale lots sired by Beatty's Club Lambs sires, closing in the next 14 days.</p>
     <div class="stats" id="stats"></div>
     <div id="alerts"></div>
   </header>
@@ -149,8 +149,15 @@ const DATA = /*__DATA__*/null;
     return;
   }
 
-  const lots = DATA.lots.map((l, i) => Object.assign({ i, t: l.closes ? new Date(l.closes) : null }, l));
   const now = new Date();
+  // Show sales closing from a few hours ago through the next 14 days, measured from the
+  // visitor's own clock so the window stays right between updates.
+  const WINDOW_DAYS = 14;
+  const windowStart = new Date(now.getTime() - 6 * 3600000);
+  const windowEnd = new Date(now.getFullYear(), now.getMonth(), now.getDate() + WINDOW_DAYS, 23, 59, 59);
+  const lots = DATA.lots
+    .map((l, i) => Object.assign({ i, t: l.closes ? new Date(l.closes) : null }, l))
+    .filter((l) => !l.t || (l.t >= windowStart && l.t <= windowEnd));
   const fmtTime = new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
   const fmtDay = new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'short', day: 'numeric' });
   const fmtStamp = new Intl.DateTimeFormat(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
@@ -254,7 +261,7 @@ const DATA = /*__DATA__*/null;
     const bits = [l.sex, l.name && l.name !== l.lot ? l.name : '', l.dam ? 'Dam: ' + l.dam : ''].filter(Boolean);
     if (bits.length) main.appendChild(el('div', 'details', bits.join(' · ')));
     if (l.consignor) main.appendChild(el('div', 'details', l.consignor));
-    if (l.note && (l.status === 'check' || !l.closes)) main.appendChild(el('div', 'note', l.note));
+    if (l.note && l.status !== 'son') main.appendChild(el('div', 'note', l.note));
     row.appendChild(main);
     if (/^https:\/\//.test(l.url || '')) {
       const a = el('a', 'view', 'View lot ↗'); a.href = l.url; a.target = '_blank'; a.rel = 'noopener';
