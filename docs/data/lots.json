@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T14:23:53+00:00",
- "seconds": 133,
+ "updated": "2026-12-14T16:12:05+00:00",
+ "seconds": 131,
  "sires": {
   "current": [
    "All Rise",
@@ -48,42 +48,6 @@
   }
  ],
  "lots": [
-  {
-   "site": "CCI Live",
-   "sale": "Barton Sheep Co. Fall Born Online Sale",
-   "location": "Paragonah, UT",
-   "lot": "1",
-   "name": "Barton Sheep Co #7019",
-   "sire_listed": "Truce",
-   "sire": "Truce",
-   "group": "frozen",
-   "status": "yes",
-   "note": "",
-   "closes": "2026-12-15T01:00:00+00:00",
-   "url": "https://cci.auction/auctions/6053/timed/lots/500393",
-   "sex": "Wether",
-   "dam": "Wizard \"Spice\"",
-   "consignor": "Barton Sheep Co. | Steve 435-590-4360 Angela 435-310-1147",
-   "kind": "lamb"
-  },
-  {
-   "site": "CCI Live",
-   "sale": "Barton Sheep Co. Fall Born Online Sale",
-   "location": "Paragonah, UT",
-   "lot": "7",
-   "name": "Barton Sheep Co #7020",
-   "sire_listed": "Truce",
-   "sire": "Truce",
-   "group": "frozen",
-   "status": "yes",
-   "note": "",
-   "closes": "2026-12-15T01:00:00+00:00",
-   "url": "https://cci.auction/auctions/6053/timed/lots/501352",
-   "sex": "Wether",
-   "dam": "Wizard \"Spice\"",
-   "consignor": "Barton Sheep Co. | Steve 435-590-4360 Angela 435-310-1147",
-   "kind": "lamb"
-  },
   {
    "site": "CCI Live",
    "sale": "Berry Farms Fall Born Males & Females Online Sale",
@@ -460,6 +424,42 @@
    "sex": "Wether",
    "dam": "Mechanic x TW (Dorset)",
    "consignor": "Long Club Lambs | Ryan",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Barton Sheep Co. Fall Born Online Sale",
+   "location": "Paragonah, UT",
+   "lot": "1",
+   "name": "Barton Sheep Co #7019",
+   "sire_listed": "Truce",
+   "sire": "Truce",
+   "group": "frozen",
+   "status": "yes",
+   "note": "",
+   "closes": "2026-12-15T02:00:00+00:00",
+   "url": "https://cci.auction/auctions/6053/timed/lots/500393",
+   "sex": "Wether",
+   "dam": "Wizard \"Spice\"",
+   "consignor": "Barton Sheep Co. | Steve 435-590-4360 Angela 435-310-1147",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Barton Sheep Co. Fall Born Online Sale",
+   "location": "Paragonah, UT",
+   "lot": "7",
+   "name": "Barton Sheep Co #7020",
+   "sire_listed": "Truce",
+   "sire": "Truce",
+   "group": "frozen",
+   "status": "yes",
+   "note": "",
+   "closes": "2026-12-15T02:00:00+00:00",
+   "url": "https://cci.auction/auctions/6053/timed/lots/501352",
+   "sex": "Wether",
+   "dam": "Wizard \"Spice\"",
+   "consignor": "Barton Sheep Co. | Steve 435-590-4360 Angela 435-310-1147",
    "kind": "lamb"
   },
   {
