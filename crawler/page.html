@@ -254,7 +254,7 @@ const DATA = /*__DATA__*/null;
     const bits = [l.sex, l.name && l.name !== l.lot ? l.name : '', l.dam ? 'Dam: ' + l.dam : ''].filter(Boolean);
     if (bits.length) main.appendChild(el('div', 'details', bits.join(' · ')));
     if (l.consignor) main.appendChild(el('div', 'details', l.consignor));
-    if (l.status === 'check' && l.note) main.appendChild(el('div', 'note', l.note));
+    if (l.note && (l.status === 'check' || !l.closes)) main.appendChild(el('div', 'note', l.note));
     row.appendChild(main);
     if (/^https:\/\//.test(l.url || '')) {
       const a = el('a', 'view', 'View lot ↗'); a.href = l.url; a.target = '_blank'; a.rel = 'noopener';

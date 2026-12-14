@@ -19,7 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # Always use the newest code, even when re-running an old run.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -28,15 +31,28 @@ jobs:
       - name: Check the sale sites
         run: python -m crawler
 
+      # The page is rebuilt from scratch each run, so this run's copy always wins:
+      # put it on top of the newest commit instead of merging, and try twice.
       - name: Save the updated page
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add docs
-          if git diff --cached --quiet; then
-            echo "Nothing changed."
-          else
+          cp -r docs "$RUNNER_TEMP/new-docs"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            rm -rf docs
+            cp -r "$RUNNER_TEMP/new-docs" docs
+            git add -A docs
+            if git diff --cached --quiet; then
+              echo "Nothing changed."
+              exit 0
+            fi
             git commit -m "Update lots $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull --rebase --autostash
-            git push
-          fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push was refused (someone else just saved). Trying again."
+            sleep 10
+          done
+          exit 1

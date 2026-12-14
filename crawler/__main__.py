@@ -56,8 +56,14 @@ def main():
         seen.add(key)
         if r.get("closes"):
             try:
-                if datetime.fromisoformat(r["closes"]) < now - timedelta(hours=6):
+                closes = datetime.fromisoformat(r["closes"])
+                if closes < now - timedelta(hours=6):
                     continue  # closed more than six hours ago
+                if closes > now + timedelta(days=180):
+                    # Almost always a typo in the sale's year: don't sort it into the future.
+                    r["note"] = (r.get("note") + " " if r.get("note") else "") + \
+                        f"The sale site lists this closing on {closes:%b %d, %Y}."
+                    r["closes"] = None
             except ValueError:
                 r["closes"] = None
         r["kind"] = lot_kind(r.get("name"), r.get("sale"))
