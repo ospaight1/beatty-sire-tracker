@@ -153,7 +153,7 @@ class SireMatcher:
         return None, None, None, ""
 
 
-SEMEN_RE = re.compile(r"\bsemen\b|\bstraws?\b|\bembryos?\b|\bunits? of\b|\bpregnanc", re.I)
+SEMEN_RE = re.compile(r"\bsemen\b|\bstraws?\b|\bembryos?\b|\bunits? of\b|\b\d+\s*units?\b|\bpregnanc", re.I)
 
 
 def lot_kind(lot_name, sale_name=""):
