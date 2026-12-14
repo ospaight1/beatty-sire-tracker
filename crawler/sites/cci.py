@@ -30,7 +30,7 @@ def _strip_html(s):
 
 def crawl(matcher, log):
     found = {}
-    for name in matcher.all_names():
+    for name in matcher.search_terms():
         url = f"{BASE}/sire-search/sheep-goat?" + urllib.parse.urlencode({"sire": name})
         try:
             props = _page_data(fetch(url))

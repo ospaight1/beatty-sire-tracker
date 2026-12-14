@@ -34,7 +34,7 @@ def _auctions(cfg, status):
 
 def clean_sale_name(name):
     """'Alpha Omega Farms I Online Sale I December 15th I VA' -> 'Alpha Omega Farms Online Sale'."""
-    parts = [p.strip() for p in re.split(r"\s+[I|~]\s+|\s+[-–]\s+", name) if p.strip()]
+    parts = [p.strip() for p in re.split(r"\s*//\s*|\s+[I|~]\s+|\s+[-–]\s+", name) if p.strip()]
     keep = []
     for p in parts:
         if re.fullmatch(r"[A-Z]{2}(/[A-Z]{2})?", p):

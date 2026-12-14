@@ -211,7 +211,11 @@ const DATA = /*__DATA__*/null;
   function matches(l, ignoreSire) {
     if (!passesToggles(l)) return false;
     if (state.site && l.site !== state.site) return false;
-    if (state.sex && (l.sex || '').toLowerCase().indexOf(state.sex.toLowerCase()) !== 0) return false;
+    if (state.sex) {
+      const s = (l.sex || '').toLowerCase();
+      const ok = state.sex === 'Ram' ? /\b(ram|buck|male|intact)\b/.test(s) : s.includes(state.sex.toLowerCase());
+      if (!ok) return false;
+    }
     if (!ignoreSire && state.sire && l.sire !== state.sire) return false;
     if (state.q) {
       const hay = [l.sale, l.name, l.lot, l.dam, l.consignor, l.location, l.sire_listed, l.site].join(' ').toLowerCase();

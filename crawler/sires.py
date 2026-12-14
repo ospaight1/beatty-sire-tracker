@@ -82,6 +82,21 @@ class SireMatcher:
     def all_names(self):
         return [n for g in self.groups.values() for n in g]
 
+    def search_terms(self):
+        """Words to type into a site's sire search. Searches match part of a name, so
+        "Tres" also finds listings spelled "Tres Amigo" or "Tres 3"."""
+        terms = []
+        for name in self.all_names():
+            key = norm(name)
+            first = key.split(" ")[0]
+            term = first if first in DISTINCT_FIRST_WORDS else name
+            if term not in terms:
+                terms.append(term)
+            for alias in ALIASES.get(key, []):
+                if not any(norm(t) in alias for t in terms):
+                    terms.append(alias)
+        return terms
+
     def _strip_prefix(self, t):
         for p in PREFIXES:
             if t.startswith(p):
@@ -109,6 +124,11 @@ class SireMatcher:
         paren = " ".join(re.findall(r"\(([^)]*)\)", t))
         primary = self._strip_prefix(primary)
 
+        # "Truce son", "Son of Tres Amigos": a different ram
+        if re.search(r"(^|\s)(son|grandson)(\s|$)", primary):
+            hit = self._find(re.sub(r"(^|\s)(grand)?son( of)?(\s|$)", " ", primary).strip())
+            if hit:
+                return "son", hit[0], hit[1], f"Sire is {sire_text.strip()}"
         # "Bruh or Wildcat", "Tres Amigos / Unicorn"
         if re.search(r"\s(or)\s|/", primary):
             for part in re.split(r"\s(?:or)\s|/", primary):
