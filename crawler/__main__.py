@@ -31,7 +31,10 @@ def main():
     started = datetime.now(timezone.utc)
     groups, from_site = load_sires()
     log(f"Beatty sires ({'from beattysclublambs.com' if from_site else 'saved list'}): "
-        f"{len(groups['current'])} current, {len(groups['frozen'])} frozen-semen")
+        f"{len(groups['current'])} current, {len(groups['frozen'])} frozen-semen (frozen-semen sires are left out)")
+    # Only Beatty's current sires count. Frozen-semen-only sires (Truce, Top Tier, ...) are
+    # neither searched for nor matched.
+    groups = {"current": groups["current"], "frozen": []}
     matcher = SireMatcher(groups)
 
     lots, site_status = [], []

@@ -9,7 +9,7 @@ It checks four sale sites:
 - **NxtGen Online Sales** (nxtgensales.com)
 - **SC Online Sales** (sconlinesales.com)
 
-The sire list is read from [Beatty's sire page](https://beattysclublambs.com/sires/) on every run, so new sires are picked up automatically. Both current sires and frozen-semen-only sires are included.
+The sire list is read from [Beatty's sire page](https://beattysclublambs.com/sires/) on every run, so new sires are picked up automatically. Only Beatty's current sires are included. Sires he now offers only as frozen semen are left out.
 
 ## How it runs
 
