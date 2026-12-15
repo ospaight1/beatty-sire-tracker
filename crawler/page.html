@@ -40,6 +40,20 @@ h1 { font-size: 26px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01e
 .sub { color: var(--muted); margin: 0; }
 .stats { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 14px 0 4px; font-size: 14px; color: var(--muted); }
 .stats b { color: var(--text); font-size: 18px; margin-right: 4px; }
+.refresh { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 12px 0 4px; }
+.btn {
+  font: inherit; font-size: 14px; font-weight: 600; color: var(--chip-on-text); background: var(--chip-on);
+  border: 1px solid var(--chip-on); border-radius: 10px; padding: 8px 14px; min-height: 40px; cursor: pointer;
+}
+.btn:disabled { opacity: .55; cursor: default; }
+.btn:not(:disabled):hover { opacity: .88; }
+.refresh-msg { font-size: 13.5px; color: var(--muted); }
+.refresh-msg.busy::before {
+  content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 7px; vertical-align: -1px;
+  border: 2px solid var(--line); border-top-color: var(--accent); border-radius: 50%; animation: spin .9s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .refresh-msg.busy::before { animation: none; } }
 .alert { background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 10px 12px; margin: 10px 0; font-size: 14px; }
 
 .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0 10px; border-bottom: 1px solid var(--line); }
@@ -108,6 +122,10 @@ footer p { margin: 8px 0; }
     <h1>Beatty sire lots</h1>
     <p class="sub">Online sale lots sired by Beatty's Club Lambs sires, closing in the next 14 days.</p>
     <div class="stats" id="stats"></div>
+    <div class="refresh" id="refresh" hidden>
+      <button type="button" class="btn" id="refresh-btn">Check for new lots</button>
+      <span class="refresh-msg" id="refresh-msg" role="status" aria-live="polite"></span>
+    </div>
     <div id="alerts"></div>
   </header>
 </div>
@@ -135,6 +153,9 @@ footer p { margin: 8px 0; }
 
 <script>
 const DATA = /*__DATA__*/null;
+// Address of the Cloudflare relay that starts a fresh check (worker/refresh.js).
+// Leave empty to hide the button.
+const RELAY_URL = '';
 
 (function () {
   const $ = (id) => document.getElementById(id);
@@ -320,7 +341,7 @@ const DATA = /*__DATA__*/null;
 
   // ----- footer
   const foot = $('foot');
-  foot.appendChild(el('p', null, 'This list is checked automatically several times a day. Lot details come straight from each sale site, so open the lot page to confirm before you bid. “Needs a look” means the listing names a Beatty sire in an unusual way, such as “Bruh or Wildcat.”'));
+  foot.appendChild(el('p', null, 'This list is checked automatically every two hours from about 6 AM to 8 PM Central' + (RELAY_URL ? ', and anyone can start a check with the button at the top' : '') + '. Lot details come straight from each sale site, so open the lot page to confirm before you bid. “Needs a look” means the listing names a Beatty sire in an unusual way, such as “Bruh or Wildcat.”'));
   foot.appendChild(el('p', null, 'Current sires: ' + (DATA.sires.current || []).join(', ') + '.'));
   if ((DATA.sires.frozen || []).length) foot.appendChild(el('p', null, 'Frozen-semen sires: ' + DATA.sires.frozen.join(', ') + '.'));
   const sl = el('p', 'sitelist');
@@ -329,6 +350,93 @@ const DATA = /*__DATA__*/null;
   foot.appendChild(el('p', null, 'Unofficial list. Not affiliated with Beatty’s Club Lambs or the sale sites.'));
 
   update();
+  setupRefresh();
+
+  // ----- "Check for new lots": asks the relay to start a run, follows it, then reloads
+  function setupRefresh() {
+    if (!/^https:\/\//.test(RELAY_URL)) return;
+    const relay = RELAY_URL.replace(/\/+$/, '');
+    const box = $('refresh'), btn = $('refresh-btn'), msg = $('refresh-msg');
+    const shownUpdated = DATA.updated || '';
+    let timer = null, ticker = null, watchingSince = null;
+    box.hidden = false;
+
+    function say(text, busy) { msg.textContent = text; msg.classList.toggle('busy', !!busy); }
+    function idle(text) { stop(); btn.disabled = false; say(text || '', false); }
+    function stop() { clearTimeout(timer); clearInterval(ticker); timer = ticker = null; }
+    async function call(path, method) {
+      const r = await fetch(relay + path, { method: method || 'GET', cache: 'no-store' });
+      const body = await r.json().catch(() => ({}));
+      if (!r.ok && !body.status) body.status = 'error';
+      return body;
+    }
+    function elapsed(since) {
+      const s = Math.max(0, Math.round((Date.now() - since) / 1000));
+      return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+    }
+
+    // Phase 1: follow the run on GitHub until it finishes.
+    function followRun(since) {
+      stop();
+      btn.disabled = true;
+      watchingSince = since;
+      const show = () => say('Checking the sale sites… this takes about 3 to 5 minutes (' + elapsed(since) + ')', true);
+      show(); ticker = setInterval(show, 1000);
+      const poll = async () => {
+        let s;
+        try { s = await call('/status'); } catch (e) { timer = setTimeout(poll, 20000); return; }
+        const run = s.run;
+        // A run that started before ours is not ours (GitHub can take a few seconds to list it).
+        const ours = run && Date.parse(run.created_at) >= since - 90000;
+        if (s.status === 'running' || !ours) {
+          if (!ours && Date.now() - since > 180000) { idle('The check didn’t start. Try again in a few minutes.'); return; }
+          timer = setTimeout(poll, 15000); return;
+        }
+        if (run.conclusion === 'success') { waitForPage(); return; }
+        idle('That check didn’t finish. The list below is from the last one that did.');
+      };
+      timer = setTimeout(poll, 8000);
+    }
+
+    // Phase 2: GitHub takes a minute to publish the new page; reload once it's there.
+    function waitForPage() {
+      stop();
+      const since = Date.now();
+      const show = () => say('Done checking. Publishing the new list… (' + elapsed(watchingSince) + ')', true);
+      show(); ticker = setInterval(show, 1000);
+      const poll = async () => {
+        try {
+          const r = await fetch('data/lots.json?t=' + Date.now(), { cache: 'no-store' });
+          const d = await r.json();
+          if (d.updated && d.updated !== shownUpdated) { stop(); say('New list ready. Loading…', true); location.reload(); return; }
+        } catch (e) { /* not published yet */ }
+        if (Date.now() - since > 300000) { idle('The new list is still publishing. Reload this page in a minute or two.'); return; }
+        timer = setTimeout(poll, 10000);
+      };
+      timer = setTimeout(poll, 10000);
+    }
+
+    btn.addEventListener('click', async () => {
+      btn.disabled = true; say('Starting a check…', true);
+      let s;
+      try { s = await call('/refresh', 'POST'); } catch (e) { s = { status: 'error' }; }
+      if (s.status === 'started') followRun(Date.parse(s.started_at) || Date.now());
+      else if (s.status === 'running') followRun(Date.parse(s.run && s.run.created_at) || Date.now());
+      else if (s.status === 'wait') {
+        const next = new Date(s.next_allowed_at);
+        const last = s.run && s.run.created_at ? new Date(s.run.created_at) : null;
+        stop();
+        say((last ? 'The sites were just checked at ' + fmtTime.format(last) + '. ' : 'The sites were just checked. ') +
+            'You can check again at ' + fmtTime.format(next) + '.', false);
+        timer = setTimeout(() => idle(''), Math.max(0, next - Date.now()) + 1000);
+      } else idle('Couldn’t start a check right now. Try again in a few minutes.');
+    });
+
+    // If someone else already started a check, show it and reload when it's done.
+    call('/status').then((s) => {
+      if (s.status === 'running' && s.run) followRun(Date.parse(s.run.created_at) || Date.now());
+    }).catch(() => {});
+  }
 })();
 </script>
 </body>

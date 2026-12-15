@@ -17,6 +17,19 @@ A GitHub Actions workflow (`.github/workflows/update.yml`) runs the crawler ever
 
 To run it right away, open the **Actions** tab, pick **Update Beatty sire lots**, and click **Run workflow**.
 
+## The "Check for new lots" button
+
+Visitors can start a check themselves. The button calls a small relay on Cloudflare (`worker/refresh.js`), which holds the GitHub key privately and starts the workflow. The relay starts at most one check every 15 minutes, counting the scheduled runs, and never two at once. The page follows the run, waits for GitHub Pages to publish the new list, then reloads.
+
+Setup:
+
+1. Create a fine-grained GitHub token limited to this repository, with **Actions: Read and write** and nothing else.
+2. Create a Cloudflare Worker, replace its code with `worker/refresh.js`, and deploy it.
+3. In the Worker's settings, add a secret named `GITHUB_TOKEN` holding the token.
+4. Put the Worker's address in `RELAY_URL` near the top of the script in `crawler/page.html`. The button stays hidden while it's empty.
+
+GitHub's fine-grained tokens expire. When the button stops working, make a new token and replace the `GITHUB_TOKEN` secret in Cloudflare.
+
 ## How lots are matched
 
 Each lot's listed sire is compared with the Beatty sire list:
