@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T19:53:29+00:00",
- "seconds": 117,
+ "updated": "2026-12-15T21:36:59+00:00",
+ "seconds": 119,
  "sires": {
   "current": [
    "All Rise",
@@ -22,12 +22,12 @@
   {
    "site": "CCI Live",
    "ok": true,
-   "count": 52
+   "count": 55
   },
   {
    "site": "Willoughby Sales",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "site": "NxtGen Online Sales",
@@ -799,6 +799,60 @@
   },
   {
    "site": "CCI Live",
+   "sale": "Dominion Livestock Fall Born Online Sale",
+   "location": "Spottswood, VA",
+   "lot": "2",
+   "name": "DLC 72519B",
+   "sire_listed": "Tres Amigos",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2026-12-16T13:00:00+00:00",
+   "url": "https://cci.auction/auctions/6253/timed/lots/504101",
+   "sex": "Wether",
+   "dam": "Bloodline",
+   "consignor": "Dominion Livestock, Jeremy 540-294-1788, John 540-241-5285",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Dominion Livestock Fall Born Online Sale",
+   "location": "Spottswood, VA",
+   "lot": "4",
+   "name": "DLC 7027",
+   "sire_listed": "Tres Amigos",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2026-12-16T13:00:00+00:00",
+   "url": "https://cci.auction/auctions/6253/timed/lots/504103",
+   "sex": "Wether",
+   "dam": "Donor Hild 19178 (Busch Light/CiCi)",
+   "consignor": "Dominion Livestock, Jeremy 540-294-1788, John 540-241-5285",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Dominion Livestock Fall Born Online Sale",
+   "location": "Spottswood, VA",
+   "lot": "6",
+   "name": "DLC 7229",
+   "sire_listed": "Tres Amigos",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2026-12-16T13:00:00+00:00",
+   "url": "https://cci.auction/auctions/6253/timed/lots/504105",
+   "sex": "Ewe",
+   "dam": "Geek Squad",
+   "consignor": "Dominion Livestock, Jeremy 540-294-1788, John 540-241-5285",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
    "sale": "Ashley Club Lambs Online Fall Born Sale",
    "location": "Lyndhurst, VA",
    "lot": "2",
@@ -1551,6 +1605,24 @@
    "sex": "Ewe",
    "dam": "Boogeyman",
    "consignor": "HC Show Stock",
+   "kind": "lamb"
+  },
+  {
+   "site": "Willoughby Sales",
+   "sale": "2027 Premier 10 Sheep and Goat Sale Indiana State Fairgrounds Live Sale 7:00 Eastern",
+   "location": "Sheridan, IN",
+   "lot": "105",
+   "name": "Lot 105 Picture Perfect Club Lambs",
+   "sire_listed": "Under the radar",
+   "sire": "Under the Radar",
+   "group": "current",
+   "status": "yes",
+   "note": "The sale site lists this closing on Mar 24, 2032.",
+   "closes": null,
+   "url": "https://wlivestock.com/auction/35160/941120",
+   "sex": "",
+   "dam": "",
+   "consignor": "Picture Perfect Club Lambs - Josh Kwolek",
    "kind": "lamb"
   }
  ]
