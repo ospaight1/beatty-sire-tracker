@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T21:36:59+00:00",
- "seconds": 119,
+ "updated": "2026-12-15T23:43:12+00:00",
+ "seconds": 120,
  "sires": {
   "current": [
    "All Rise",
@@ -27,7 +27,7 @@
   {
    "site": "Willoughby Sales",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "site": "NxtGen Online Sales",
@@ -1605,24 +1605,6 @@
    "sex": "Ewe",
    "dam": "Boogeyman",
    "consignor": "HC Show Stock",
-   "kind": "lamb"
-  },
-  {
-   "site": "Willoughby Sales",
-   "sale": "2027 Premier 10 Sheep and Goat Sale Indiana State Fairgrounds Live Sale 7:00 Eastern",
-   "location": "Sheridan, IN",
-   "lot": "105",
-   "name": "Lot 105 Picture Perfect Club Lambs",
-   "sire_listed": "Under the radar",
-   "sire": "Under the Radar",
-   "group": "current",
-   "status": "yes",
-   "note": "The sale site lists this closing on Mar 24, 2032.",
-   "closes": null,
-   "url": "https://wlivestock.com/auction/35160/941120",
-   "sex": "",
-   "dam": "",
-   "consignor": "Picture Perfect Club Lambs - Josh Kwolek",
    "kind": "lamb"
   }
  ]
