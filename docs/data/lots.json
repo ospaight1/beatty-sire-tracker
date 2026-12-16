@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:04:43+00:00",
+ "updated": "2026-12-16T19:07:39+00:00",
  "seconds": 101,
  "sires": {
   "current": [
@@ -27,7 +27,7 @@
   {
    "site": "Willoughby Sales",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "site": "NxtGen Online Sales",
@@ -687,6 +687,42 @@
    "sex": "Ewe",
    "dam": "",
    "consignor": "Albers Club Lambs | Pete 707-321-3101",
+   "kind": "lamb"
+  },
+  {
+   "site": "Willoughby Sales",
+   "sale": "Wheaton Hampshires Click to Claim 20th",
+   "location": "Charlotte, MI",
+   "lot": "",
+   "name": "MOTOR CITY MUSCLE",
+   "sire_listed": "Tres Amigos",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2026-12-21T04:59:00+00:00",
+   "url": "https://wlivestock.com/auction/34582/944564",
+   "sex": "",
+   "dam": "Wheaton 23-113 (Donor) (Chief)",
+   "consignor": "Wheaton Hampshires",
+   "kind": "lamb"
+  },
+  {
+   "site": "Willoughby Sales",
+   "sale": "Wheaton Hampshires Click to Claim 20th",
+   "location": "Charlotte, MI",
+   "lot": "",
+   "name": "LUCKY DAY",
+   "sire_listed": "Tres Amigos",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2026-12-21T04:59:00+00:00",
+   "url": "https://wlivestock.com/auction/34582/944573",
+   "sex": "",
+   "dam": "Wheaton 23-015 (Donor) (How High)",
+   "consignor": "Wheaton Hampshires",
    "kind": "lamb"
   },
   {
