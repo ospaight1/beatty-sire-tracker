@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:00:18+00:00",
+ "updated": "2026-12-17T22:53:45+00:00",
  "seconds": 85,
  "sires": {
   "current": [
@@ -27,7 +27,7 @@
   {
    "site": "Willoughby Sales",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "site": "NxtGen Online Sales",
@@ -57,6 +57,24 @@
    "sex": "",
    "dam": "How High 1827",
    "consignor": "Matt Casarotti",
+   "kind": "lamb"
+  },
+  {
+   "site": "Willoughby Sales",
+   "sale": "2026 The Wish List Holiday Livestock Auction LIVE AUCTION Lebanon, IN Dec. 19, 2026",
+   "location": "Lebanon, IN",
+   "lot": "",
+   "name": "27006",
+   "sire_listed": "Tres Amigos",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "yes",
+   "note": "The sale site lists the year as 2031.",
+   "closes": "2026-12-18T18:00:00+00:00",
+   "url": "https://wlivestock.com/auction/33813/936660",
+   "sex": "Ewe",
+   "dam": "Dam's sire Blue Light",
+   "consignor": "James Thompson",
    "kind": "lamb"
   },
   {
