@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T16:57:43+00:00",
- "seconds": 86,
+ "updated": "2026-12-18T19:14:04+00:00",
+ "seconds": 87,
  "sires": {
   "current": [
    "All Rise",
@@ -45,7 +45,7 @@
    "site": "Willoughby Sales",
    "sale": "2026 The Wish List Holiday Livestock Auction LIVE AUCTION Lebanon, IN Dec. 19, 2026",
    "location": "Lebanon, IN",
-   "lot": "",
+   "lot": "3",
    "name": "27006",
    "sire_listed": "Tres Amigos",
    "sire": "Tres Amigos",
@@ -63,8 +63,8 @@
    "site": "Willoughby Sales",
    "sale": "2026 The Wish List Holiday Livestock Auction LIVE AUCTION Lebanon, IN Dec. 19, 2026",
    "location": "Lebanon, IN",
-   "lot": "",
-   "name": "2406",
+   "lot": "6",
+   "name": "2706",
    "sire_listed": "Unfiltered",
    "sire": "Unfiltered",
    "group": "current",
@@ -81,7 +81,7 @@
    "site": "Willoughby Sales",
    "sale": "2026 The Wish List Holiday Livestock Auction LIVE AUCTION Lebanon, IN Dec. 19, 2026",
    "location": "Lebanon, IN",
-   "lot": "",
+   "lot": "15",
    "name": "2703",
    "sire_listed": "Unfiltered",
    "sire": "Unfiltered",
