@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:14:04+00:00",
+ "updated": "2026-12-18T20:58:08+00:00",
  "seconds": 87,
  "sires": {
   "current": [
@@ -32,7 +32,7 @@
   {
    "site": "NxtGen Online Sales",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "site": "SC Online Sales",
@@ -165,6 +165,24 @@
    "sex": "",
    "dam": "Smokin Cowboy",
    "consignor": "Chance Neff",
+   "kind": "lamb"
+  },
+  {
+   "site": "NxtGen Online Sales",
+   "sale": "California Christmas",
+   "location": "Miles, TX",
+   "lot": "35",
+   "name": "Lot 35 - Beam Ranch",
+   "sire_listed": "Under The Radar",
+   "sire": "Under the Radar",
+   "group": "current",
+   "status": "yes",
+   "note": "The sale site lists the year as 2031.",
+   "closes": "2026-12-18T22:00:00+00:00",
+   "url": "https://bid.nxtgensales.com/auction/34895/945346",
+   "sex": "",
+   "dam": "Big Pookie",
+   "consignor": "Andrew Beam",
    "kind": "lamb"
   },
   {
