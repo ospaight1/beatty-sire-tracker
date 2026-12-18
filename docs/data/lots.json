@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:06:34+00:00",
+ "updated": "2026-12-18T13:20:01+00:00",
  "seconds": 85,
  "sires": {
   "current": [
@@ -27,7 +27,7 @@
   {
    "site": "Willoughby Sales",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "site": "NxtGen Online Sales",
@@ -41,24 +41,6 @@
   }
  ],
  "lots": [
-  {
-   "site": "Willoughby Sales",
-   "sale": "Three Sisters Sheep & Friends Fall Born Online Sale",
-   "location": "Williams, CA",
-   "lot": "12",
-   "name": "2126",
-   "sire_listed": "Under the Radar",
-   "sire": "Under the Radar",
-   "group": "current",
-   "status": "yes",
-   "note": "",
-   "closes": "2026-12-18T03:10:18+00:00",
-   "url": "https://wlivestock.com/auction/34804/941390",
-   "sex": "",
-   "dam": "How High 1827",
-   "consignor": "Matt Casarotti",
-   "kind": "lamb"
-  },
   {
    "site": "Willoughby Sales",
    "sale": "2026 The Wish List Holiday Livestock Auction LIVE AUCTION Lebanon, IN Dec. 19, 2026",
