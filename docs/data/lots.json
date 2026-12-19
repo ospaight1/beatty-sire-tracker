@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T16:57:48+00:00",
- "seconds": 88,
+ "updated": "2026-12-19T19:01:30+00:00",
+ "seconds": 85,
  "sires": {
   "current": [
    "All Rise",
@@ -27,7 +27,7 @@
   {
    "site": "Willoughby Sales",
    "ok": true,
-   "count": 5
+   "count": 2
   },
   {
    "site": "NxtGen Online Sales",
@@ -309,60 +309,6 @@
    "sex": "Ewe",
    "dam": "Boogeyman",
    "consignor": "HC Show Stock",
-   "kind": "lamb"
-  },
-  {
-   "site": "Willoughby Sales",
-   "sale": "2026 The Wish List Holiday Livestock Auction LIVE AUCTION Lebanon, IN Dec. 19, 2026",
-   "location": "Lebanon, IN",
-   "lot": "3",
-   "name": "27006",
-   "sire_listed": "Tres Amigos",
-   "sire": "Tres Amigos",
-   "group": "current",
-   "status": "yes",
-   "note": "The sale site lists this closing on Dec 18, 2031.",
-   "closes": null,
-   "url": "https://wlivestock.com/auction/33813/936660",
-   "sex": "Ewe",
-   "dam": "Dam's sire Blue Light",
-   "consignor": "James Thompson",
-   "kind": "lamb"
-  },
-  {
-   "site": "Willoughby Sales",
-   "sale": "2026 The Wish List Holiday Livestock Auction LIVE AUCTION Lebanon, IN Dec. 19, 2026",
-   "location": "Lebanon, IN",
-   "lot": "6",
-   "name": "2706",
-   "sire_listed": "Unfiltered",
-   "sire": "Unfiltered",
-   "group": "current",
-   "status": "yes",
-   "note": "The sale site lists this closing on Dec 18, 2031.",
-   "closes": null,
-   "url": "https://wlivestock.com/auction/33813/939397",
-   "sex": "Whether",
-   "dam": "Break the Bank",
-   "consignor": "Don Rodenbeck and Austin Rodenbeck",
-   "kind": "lamb"
-  },
-  {
-   "site": "Willoughby Sales",
-   "sale": "2026 The Wish List Holiday Livestock Auction LIVE AUCTION Lebanon, IN Dec. 19, 2026",
-   "location": "Lebanon, IN",
-   "lot": "15",
-   "name": "2703",
-   "sire_listed": "Unfiltered",
-   "sire": "Unfiltered",
-   "group": "current",
-   "status": "yes",
-   "note": "The sale site lists this closing on Dec 18, 2031.",
-   "closes": null,
-   "url": "https://wlivestock.com/auction/33813/939398",
-   "sex": "Ewe",
-   "dam": "Family Affair",
-   "consignor": "Don Rodenbeck and Austin Rodenbeck",
    "kind": "lamb"
   },
   {
