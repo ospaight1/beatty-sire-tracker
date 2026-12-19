@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:54:29+00:00",
+ "updated": "2026-12-19T22:51:51+00:00",
  "seconds": 85,
  "sires": {
   "current": [
@@ -32,7 +32,7 @@
   {
    "site": "NxtGen Online Sales",
    "ok": true,
-   "count": 5
+   "count": 0
   },
   {
    "site": "SC Online Sales",
@@ -309,96 +309,6 @@
    "sex": "Ewe",
    "dam": "Boogeyman",
    "consignor": "HC Show Stock",
-   "kind": "lamb"
-  },
-  {
-   "site": "NxtGen Online Sales",
-   "sale": "California Christmas",
-   "location": "Miles, TX",
-   "lot": "9",
-   "name": "Lot 9 - Beam Ranch",
-   "sire_listed": "Under the Radar",
-   "sire": "Under the Radar",
-   "group": "current",
-   "status": "yes",
-   "note": "The sale site lists this closing on Dec 18, 2031.",
-   "closes": null,
-   "url": "https://bid.nxtgensales.com/auction/34895/942566",
-   "sex": "",
-   "dam": "Big Pookie",
-   "consignor": "Andrew Beam",
-   "kind": "lamb"
-  },
-  {
-   "site": "NxtGen Online Sales",
-   "sale": "California Christmas",
-   "location": "Miles, TX",
-   "lot": "10",
-   "name": "Lot 10 - Farinelli Livestock",
-   "sire_listed": "Unfiltered",
-   "sire": "Unfiltered",
-   "group": "current",
-   "status": "yes",
-   "note": "The sale site lists this closing on Dec 18, 2031.",
-   "closes": null,
-   "url": "https://bid.nxtgensales.com/auction/34895/942080",
-   "sex": "",
-   "dam": "240 (Mississippi Hippie x Impact)",
-   "consignor": "Farinelli Livestock",
-   "kind": "lamb"
-  },
-  {
-   "site": "NxtGen Online Sales",
-   "sale": "California Christmas",
-   "location": "Miles, TX",
-   "lot": "11",
-   "name": "Lot 11 - Farinelli Livestock",
-   "sire_listed": "Unfiltered",
-   "sire": "Unfiltered",
-   "group": "current",
-   "status": "yes",
-   "note": "The sale site lists this closing on Dec 18, 2031.",
-   "closes": null,
-   "url": "https://bid.nxtgensales.com/auction/34895/942081",
-   "sex": "",
-   "dam": "240 (Mississippi Hippi X Impact )",
-   "consignor": "Farinelli Livestock",
-   "kind": "lamb"
-  },
-  {
-   "site": "NxtGen Online Sales",
-   "sale": "California Christmas",
-   "location": "Miles, TX",
-   "lot": "23",
-   "name": "Lot 23 - L&B Livestock",
-   "sire_listed": "Under The Radar",
-   "sire": "Under the Radar",
-   "group": "current",
-   "status": "yes",
-   "note": "The sale site lists this closing on Dec 18, 2031.",
-   "closes": null,
-   "url": "https://bid.nxtgensales.com/auction/34895/943586",
-   "sex": "",
-   "dam": "Smokin Cowboy",
-   "consignor": "Chance Neff",
-   "kind": "lamb"
-  },
-  {
-   "site": "NxtGen Online Sales",
-   "sale": "California Christmas",
-   "location": "Miles, TX",
-   "lot": "35",
-   "name": "Lot 35 - Beam Ranch",
-   "sire_listed": "Under The Radar",
-   "sire": "Under the Radar",
-   "group": "current",
-   "status": "yes",
-   "note": "The sale site lists this closing on Dec 18, 2031.",
-   "closes": null,
-   "url": "https://bid.nxtgensales.com/auction/34895/945346",
-   "sex": "",
-   "dam": "Big Pookie",
-   "consignor": "Andrew Beam",
    "kind": "lamb"
   }
  ]
