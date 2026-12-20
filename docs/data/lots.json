@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T01:22:17+00:00",
- "seconds": 85,
+ "updated": "2026-12-20T03:00:44+00:00",
+ "seconds": 84,
  "sires": {
   "current": [
    "All Rise",
@@ -22,7 +22,7 @@
   {
    "site": "CCI Live",
    "ok": true,
-   "count": 6
+   "count": 4
   },
   {
    "site": "Willoughby Sales",
@@ -41,42 +41,6 @@
   }
  ],
  "lots": [
-  {
-   "site": "CCI Live",
-   "sale": "The First Crack Online Sale",
-   "location": "CALIFORNIA",
-   "lot": "3",
-   "name": "27004",
-   "sire_listed": "Under the Radar",
-   "sire": "Under the Radar",
-   "group": "current",
-   "status": "yes",
-   "note": "",
-   "closes": "2026-12-20T01:00:00+00:00",
-   "url": "https://cci.auction/auctions/5783/timed/lots/499869",
-   "sex": "Wether",
-   "dam": "",
-   "consignor": "Albers Club Lambs | Pete 707-321-3101",
-   "kind": "lamb"
-  },
-  {
-   "site": "CCI Live",
-   "sale": "The First Crack Online Sale",
-   "location": "CALIFORNIA",
-   "lot": "11",
-   "name": "27001",
-   "sire_listed": "Under the Radar",
-   "sire": "Under the Radar",
-   "group": "current",
-   "status": "yes",
-   "note": "",
-   "closes": "2026-12-20T01:00:00+00:00",
-   "url": "https://cci.auction/auctions/5783/timed/lots/499877",
-   "sex": "Ewe",
-   "dam": "",
-   "consignor": "Albers Club Lambs | Pete 707-321-3101",
-   "kind": "lamb"
-  },
   {
    "site": "Willoughby Sales",
    "sale": "Wheaton Hampshires Click to Claim 20th",
