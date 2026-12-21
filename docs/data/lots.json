@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T03:12:30+00:00",
- "seconds": 82,
+ "updated": "2026-12-21T05:41:08+00:00",
+ "seconds": 83,
  "sires": {
   "current": [
    "All Rise",
@@ -27,7 +27,7 @@
   {
    "site": "Willoughby Sales",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "site": "NxtGen Online Sales",
@@ -41,42 +41,6 @@
   }
  ],
  "lots": [
-  {
-   "site": "Willoughby Sales",
-   "sale": "Wheaton Hampshires Click to Claim 20th",
-   "location": "Charlotte, MI",
-   "lot": "",
-   "name": "MOTOR CITY MUSCLE",
-   "sire_listed": "Tres Amigos",
-   "sire": "Tres Amigos",
-   "group": "current",
-   "status": "yes",
-   "note": "",
-   "closes": "2026-12-21T04:59:00+00:00",
-   "url": "https://wlivestock.com/auction/34582/944564",
-   "sex": "",
-   "dam": "Wheaton 23-113 (Donor) (Chief)",
-   "consignor": "Wheaton Hampshires",
-   "kind": "lamb"
-  },
-  {
-   "site": "Willoughby Sales",
-   "sale": "Wheaton Hampshires Click to Claim 20th",
-   "location": "Charlotte, MI",
-   "lot": "",
-   "name": "LUCKY DAY",
-   "sire_listed": "Tres Amigos",
-   "sire": "Tres Amigos",
-   "group": "current",
-   "status": "yes",
-   "note": "",
-   "closes": "2026-12-21T04:59:00+00:00",
-   "url": "https://wlivestock.com/auction/34582/944573",
-   "sex": "",
-   "dam": "Wheaton 23-015 (Donor) (How High)",
-   "consignor": "Wheaton Hampshires",
-   "kind": "lamb"
-  },
   {
    "site": "SC Online Sales",
    "sale": "Beatty's Club Lambs C2C Stocking Stuffer Semen Sale",
