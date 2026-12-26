@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:57:32+00:00",
+ "updated": "2026-12-26T19:07:19+00:00",
  "seconds": 91,
  "sires": {
   "current": [
@@ -217,7 +217,7 @@
    "closes": "2027-01-06T01:00:00+00:00",
    "url": "https://cci.auction/auctions/6352/timed/lots/506132",
    "sex": "Ewe",
-   "dam": "25040",
+   "dam": "Hestia (Company Man x 2743)",
    "consignor": "Tad Thompson",
    "kind": "lamb"
   },
@@ -235,7 +235,7 @@
    "closes": "2027-01-06T01:00:00+00:00",
    "url": "https://cci.auction/auctions/6352/timed/lots/506133",
    "sex": "Wether",
-   "dam": "25040",
+   "dam": "Hestia (Company Man x 2743)",
    "consignor": "Tad Thompson",
    "kind": "lamb"
   },
@@ -253,7 +253,7 @@
    "closes": "2027-01-06T01:00:00+00:00",
    "url": "https://cci.auction/auctions/6352/timed/lots/506134",
    "sex": "Wether",
-   "dam": "25040",
+   "dam": "Hestia (Company Man x 2743)",
    "consignor": "Tad Thompson",
    "kind": "lamb"
   },
@@ -271,7 +271,7 @@
    "closes": "2027-01-06T01:00:00+00:00",
    "url": "https://cci.auction/auctions/6352/timed/lots/506136",
    "sex": "Wether",
-   "dam": "Mingo (24075)",
+   "dam": "Mingo (Superfly x 4289)",
    "consignor": "Tad Thompson",
    "kind": "lamb"
   },
