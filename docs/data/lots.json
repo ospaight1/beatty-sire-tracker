@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T01:27:47+00:00",
- "seconds": 101,
+ "updated": "2026-12-31T03:14:13+00:00",
+ "seconds": 103,
  "sires": {
   "current": [
    "All Rise",
@@ -22,7 +22,7 @@
   {
    "site": "CCI Live",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "site": "Willoughby Sales",
@@ -219,6 +219,24 @@
    "sex": "Wether",
    "dam": "Tres Amigos x Top Tier",
    "consignor": "",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Brassfield Family Show Stock Online Fall Born Sale #3",
+   "location": "Weiser,ID",
+   "lot": "11",
+   "name": "BRASSFIELD 3523",
+   "sire_listed": "Stiiizy (Tres Amigos x Donor London)",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "son",
+   "note": "Sire is Stiiizy (Tres Amigos x Donor London)",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://cci.auction/auctions/5724/timed/lots/506935",
+   "sex": "Ewe",
+   "dam": "Big City x Popcorn",
+   "consignor": "Kaycee Brassfield (559) 560-8359",
    "kind": "lamb"
   },
   {
