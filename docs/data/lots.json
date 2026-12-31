@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T21:00:05+00:00",
- "seconds": 104,
+ "updated": "2026-12-31T22:57:59+00:00",
+ "seconds": 108,
  "sires": {
   "current": [
    "All Rise",
@@ -22,7 +22,7 @@
   {
    "site": "CCI Live",
    "ok": true,
-   "count": 10
+   "count": 14
   },
   {
    "site": "Willoughby Sales",
@@ -37,7 +37,7 @@
   {
    "site": "SC Online Sales",
    "ok": true,
-   "count": 39
+   "count": 40
   }
  ],
  "lots": [
@@ -237,6 +237,96 @@
    "sex": "Wether",
    "dam": "Tres Amigos x Top Tier",
    "consignor": "",
+   "kind": "lamb"
+  },
+  {
+   "site": "SC Online Sales",
+   "sale": "Adam Family Club Lambs Fall Born Online Sale",
+   "location": "OH",
+   "lot": "13",
+   "name": "27044",
+   "sire_listed": "Unfiltered",
+   "sire": "Unfiltered",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://www.sconlinesales.com/Bids/AuctionsListing/48923",
+   "sex": "Wether",
+   "dam": "Ceasefire",
+   "consignor": "",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Baldwin Club Lambs Fall Born Online Sale",
+   "location": "Union City, IN",
+   "lot": "1",
+   "name": "BCL N2623",
+   "sire_listed": "Under the Radar",
+   "sire": "Under the Radar",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://cci.auction/auctions/6330/timed/lots/507225",
+   "sex": "Wether",
+   "dam": "Top Tier",
+   "consignor": "BALDWIN CLUB LAMBS - Ethan 765-546-9417",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Baldwin Club Lambs Fall Born Online Sale",
+   "location": "Union City, IN",
+   "lot": "2",
+   "name": "BCL N2620",
+   "sire_listed": "Under the Radar",
+   "sire": "Under the Radar",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://cci.auction/auctions/6330/timed/lots/507226",
+   "sex": "Wether",
+   "dam": "Macho Man x Top Tier",
+   "consignor": "BALDWIN CLUB LAMBS - Ethan 765-546-9417",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Baldwin Club Lambs Fall Born Online Sale",
+   "location": "Union City, IN",
+   "lot": "5",
+   "name": "BCL N2622",
+   "sire_listed": "Under the Radar",
+   "sire": "Under the Radar",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://cci.auction/auctions/6330/timed/lots/507229",
+   "sex": "Wether",
+   "dam": "Top Tier",
+   "consignor": "BALDWIN CLUB LAMBS - Ethan 765-546-9417",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Baldwin Club Lambs Fall Born Online Sale",
+   "location": "Union City, IN",
+   "lot": "6",
+   "name": "BCL N2621",
+   "sire_listed": "Under the Radar",
+   "sire": "Under the Radar",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://cci.auction/auctions/6330/timed/lots/507230",
+   "sex": "Wether",
+   "dam": "Macho Man x Top Tier",
+   "consignor": "BALDWIN CLUB LAMBS - Ethan 765-546-9417",
    "kind": "lamb"
   },
   {
