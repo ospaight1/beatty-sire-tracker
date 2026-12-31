@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T19:11:34+00:00",
- "seconds": 103,
+ "updated": "2026-12-31T21:00:05+00:00",
+ "seconds": 104,
  "sires": {
   "current": [
    "All Rise",
@@ -37,7 +37,7 @@
   {
    "site": "SC Online Sales",
    "ok": true,
-   "count": 37
+   "count": 39
   }
  ],
  "lots": [
@@ -236,6 +236,42 @@
    "url": "https://www.sconlinesales.com/Bids/AuctionsListing/48923",
    "sex": "Wether",
    "dam": "Tres Amigos x Top Tier",
+   "consignor": "",
+   "kind": "lamb"
+  },
+  {
+   "site": "SC Online Sales",
+   "sale": "Beck Show Lambs Early November Born Online Sale",
+   "location": "OH",
+   "lot": "2",
+   "name": "2710 Wether",
+   "sire_listed": "Under the Radar",
+   "sire": "Under the Radar",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://www.sconlinesales.com/Bids/AuctionsListing/49212",
+   "sex": "Wether",
+   "dam": "Big Chill x Joint Venture",
+   "consignor": "",
+   "kind": "lamb"
+  },
+  {
+   "site": "SC Online Sales",
+   "sale": "Beck Show Lambs Early November Born Online Sale",
+   "location": "OH",
+   "lot": "3",
+   "name": "2718 Wether",
+   "sire_listed": "Under the Radar",
+   "sire": "Under the Radar",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://www.sconlinesales.com/Bids/AuctionsListing/49212",
+   "sex": "Wether",
+   "dam": "Bombshell",
    "consignor": "",
    "kind": "lamb"
   },
