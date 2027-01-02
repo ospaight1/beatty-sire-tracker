@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T22:56:41+00:00",
- "seconds": 111,
+ "updated": "2027-01-02T01:27:55+00:00",
+ "seconds": 112,
  "sires": {
   "current": [
    "All Rise",
@@ -22,7 +22,7 @@
   {
    "site": "CCI Live",
    "ok": true,
-   "count": 22
+   "count": 25
   },
   {
    "site": "Willoughby Sales",
@@ -759,6 +759,60 @@
    "sex": "Wether",
    "dam": "Donor 3004 Grinch x DTM",
    "consignor": "",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Thompson Livestock Fall Born Sale",
+   "location": "Frankfort, IN",
+   "lot": "2",
+   "name": "27012",
+   "sire_listed": "Tres Amigos",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://cci.auction/auctions/6369/timed/lots/507427",
+   "sex": "Wether",
+   "dam": "Donor Tamera (Crazy Monkey x Emcee)",
+   "consignor": "James Thompson (765) 277-9146",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Thompson Livestock Fall Born Sale",
+   "location": "Frankfort, IN",
+   "lot": "3",
+   "name": "27003",
+   "sire_listed": "Tres Amigos",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://cci.auction/auctions/6369/timed/lots/507428",
+   "sex": "Wether",
+   "dam": "Blue Light",
+   "consignor": "James Thompson (765) 277-9146",
+   "kind": "lamb"
+  },
+  {
+   "site": "CCI Live",
+   "sale": "Thompson Livestock Fall Born Sale",
+   "location": "Frankfort, IN",
+   "lot": "6",
+   "name": "27016",
+   "sire_listed": "Tres Amigos",
+   "sire": "Tres Amigos",
+   "group": "current",
+   "status": "yes",
+   "note": "",
+   "closes": "2027-01-06T01:00:00+00:00",
+   "url": "https://cci.auction/auctions/6369/timed/lots/507431",
+   "sex": "Wether",
+   "dam": "Truce",
+   "consignor": "James Thompson (765) 277-9146",
    "kind": "lamb"
   },
   {
